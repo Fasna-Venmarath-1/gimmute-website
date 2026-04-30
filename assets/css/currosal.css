@@ -1,0 +1,58 @@
+/* --- 1. Container & Fade Effects --- */
+.brand-slider-wrapper {
+    position: relative;
+    overflow: hidden;
+    padding: 20px 0;
+    /* Optional: adds breathing room */
+}
+
+/* The Fade Overlay Gradients */
+.fade-overlay {
+    position: absolute;
+    top: 0;
+    width: 150px;
+    /* Adjust width of the fade */
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+    /* Allows clicking through */
+}
+
+/* LEFT FADE: Matches your section background color */
+.fade-left {
+    left: 0;
+    /* IMPORTANT: Replace #f6f6f6 with the exact color of rts-brand__bg--section */
+    background: linear-gradient(to right, #f6f6f6, transparent);
+}
+
+/* RIGHT FADE */
+.fade-right {
+    right: 0;
+    /* IMPORTANT: Replace #f6f6f6 with the exact color of rts-brand__bg--section */
+    background: linear-gradient(to left, #f6f6f6, transparent);
+}
+
+/* --- 2. The Slider Motion --- */
+/* This forces Swiper to move continuously like a news ticker */
+.brand-marquee .swiper-wrapper {
+    transition-timing-function: linear !important;
+}
+
+/* --- 3. Logo Styling --- */
+.rts-brand__slider--single img {
+    opacity: 0.5;
+    filter: grayscale(100%);
+    transition: all 0.4s ease;
+    max-width: 140px;
+    /* Control logo size */
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+/* Colorize on Hover */
+.rts-brand__slider--single:hover img {
+    opacity: 1;
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}

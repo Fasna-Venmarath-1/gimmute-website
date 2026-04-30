@@ -1,0 +1,8 @@
+
+RewriteEngine on
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-SSL} !on
+RewriteCond %{HTTP_HOST} ^gimmute\.greencloud\.live$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.gimmute\.greencloud\.live$
+RewriteRule ^/?$ "https\:\/\/gimmute\.greencloud\.live\/" [R=301,L]
+

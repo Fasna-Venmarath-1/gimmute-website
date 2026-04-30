@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<!-- created by Maen Alrefai -->
+
+
+<url>
+  <loc>https://gimmute.greencloud.live/</loc>
+  <lastmod>2024-02-11T12:40:13+00:00</lastmod>
+  <priority>1.00</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/index.html</loc>
+  <lastmod>2024-02-11T12:40:13+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/supportedplatforms.html</loc>
+  <lastmod>2024-02-15T12:40:13+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/unifiedbackup.html</loc>
+  <lastmod>2024-03-09T12:40:13+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/physicalclouds.html</loc>
+  <lastmod>2024-02-11T12:40:46+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/virtualclouds.html</loc>
+  <lastmod>2024-02-11T12:41:49+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/privatecloud.html</loc>
+  <lastmod>2024-02-11T12:41:11+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/hybridcloud.html</loc>
+  <lastmod>2024-02-11T12:40:03+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/publiccloud.html</loc>
+  <lastmod>2024-02-11T12:41:27+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/veeam.html</loc>
+  <lastmod>2024-02-11T12:41:38+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/netbackup.html</loc>
+  <lastmod>2024-02-11T12:40:24+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/vssbackup.html</loc>
+  <lastmod>2024-02-11T12:42:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/oraclerecovery.html</loc>
+  <lastmod>2024-02-11T12:40:35+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/pricing-two.html</loc>
+  <lastmod>2024-02-11T12:40:58+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/customer-presence.html</loc>
+  <lastmod>2024-02-11T12:39:47+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/about.html</loc>
+  <lastmod>2024-02-11T12:38:47+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://gimmute.greencloud.live/contact.html</loc>
+  <lastmod>2024-02-11T12:39:31+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+
+</urlset>

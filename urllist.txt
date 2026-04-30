@@ -1,0 +1,17 @@
+https://gimmute.greencloud.live/
+https://gimmute.greencloud.live/index.html
+https://gimmute.greencloud.live/supportedplatforms.html
+https://gimmute.greencloud.live/unifiedbackup.html
+https://gimmute.greencloud.live/physicalclouds.html
+https://gimmute.greencloud.live/virtualclouds.html
+https://gimmute.greencloud.live/privatecloud.html
+https://gimmute.greencloud.live/hybridcloud.html
+https://gimmute.greencloud.live/publiccloud.html
+https://gimmute.greencloud.live/veeam.html
+https://gimmute.greencloud.live/netbackup.html
+https://gimmute.greencloud.live/vssbackup.html
+https://gimmute.greencloud.live/oraclerecovery.html
+https://gimmute.greencloud.live/pricing-two.html
+https://gimmute.greencloud.live/customer-presence.html
+https://gimmute.greencloud.live/about.html
+https://gimmute.greencloud.live/contact.html

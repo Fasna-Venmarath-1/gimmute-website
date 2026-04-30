@@ -1,0 +1,22 @@
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Archives / backups
+*.zip
+*.tar
+*.gz
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Python (future-safe)
+__pycache__/
+*.pyc

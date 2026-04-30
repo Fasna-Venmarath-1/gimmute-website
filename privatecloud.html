@@ -1,0 +1,564 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>G-Immute | Private Cloud Disaster Recovery</title>
+    <meta name="description"
+        content="G-Immute facilitates replication from one system to another, serving as a robust Private Cloud disaster recovery solution.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/fav.png">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/default-icons.css">
+    <link rel="stylesheet" href="assets/css/default.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/odometer.css">
+    <link rel="stylesheet" href="assets/css/aos.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+    <button class="scroll__top scroll-to-target" data-target="html">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <header class="transparent-header">
+        <div id="header-fixed-height"></div>
+        <div id="sticky-header" class="tg-header__area tg-header__area-four">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="tgmenu__wrap">
+                            <nav class="tgmenu__nav">
+                                <div class="logo">
+                                    <a href="index.html"><img src="assets/images/logo/logo-4.png" alt="G-Immute Logo"
+                                            style="max-height: 50px;"></a>
+                                </div>
+                                <div class="tgmenu__navbar-wrap tgmenu__main-menu d-none d-lg-flex">
+                                    <ul class="navigation">
+                                        <li class="active"><a href="index.html">Home</a></li>
+
+                                        <li class="menu-item-has-children tg-mega-menu-has-children">
+                                            <a href="supportedplatforms.html">Supported Platforms</a>
+                                            <div class="tg-mega-menu-wrap tg-mega-menu-wrap-two">
+
+                                                <div class="tg-mega-menu-left-side">
+                                                    <h5 class="mega-menu-title mega-menu-title-two">SUPPORTED PLATFORMS
+                                                    </h5>
+                                                    <div class="row gutter-y-24">
+
+                                                        <div class="col-lg-4">
+                                                            <div class="mega-menu-item-two">
+                                                                <a href="supportedplatforms.html#physicalclouds">
+                                                                    <div class="icon">
+                                                                        <img src="assets/images/mega-menu/22.svg"
+                                                                            alt="Physical">
+                                                                    </div>
+                                                                    <div class="content">
+                                                                        <strong class="title">Physical</strong>
+                                                                        <span>Supported Platforms</span>
+                                                                    </div>
+                                                                </a>
+                                                            </div>
+                                                        </div>
+
+                                                        <div class="col-lg-4">
+                                                            <div class="mega-menu-item-two">
+                                                                <a href="supportedplatforms.html#virtualcloud">
+                                                                    <div class="icon">
+                                                                        <img src="assets/images/mega-menu/24.svg"
+                                                                            alt="Virtual">
+                                                                    </div>
+                                                                    <div class="content">
+                                                                        <strong class="title">Virtual</strong>
+                                                                        <span>Supported Platforms</span>
+                                                                    </div>
+                                                                </a>
+                                                            </div>
+                                                        </div>
+
+                                                        <div class="col-lg-4">
+                                                            <div class="mega-menu-item-two">
+                                                                <a href="supportedplatforms.html#clouddisasterrecovery">
+                                                                    <div class="icon">
+                                                                        <img src="assets/images/mega-menu/17.svg"
+                                                                            alt="Cloud">
+                                                                    </div>
+                                                                    <div class="content">
+                                                                        <strong class="title">Cloud</strong>
+                                                                        <span>Supported Platforms</span>
+                                                                    </div>
+                                                                </a>
+                                                            </div>
+                                                        </div>
+
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </li>
+
+                                        <li class="menu-item-has-children tg-mega-menu-has-children">
+                                            <a href="veeam.html">Supported backup application</a>
+                                            <div class="tg-mega-menu-wrap tg-mega-menu-wrap-three">
+
+                                                <div class="tg-mega-menu-left-side-two">
+                                                    <h5 class="mega-menu-title mega-menu-title-two">SUPPORTED BACKUP
+                                                        APPLICATION</h5>
+
+                                                    <div class="mega-menu-item-wrap">
+
+                                                        <div class="mega-menu-item-two mega-menu-item-three">
+                                                            <a href="veeam.html">
+                                                                <div class="icon">
+                                                                    <img src="assets/images/mega-menu/22.svg"
+                                                                        alt="VEEAM">
+                                                                </div>
+                                                                <div class="content">
+                                                                    <strong class="title">VEEAM</strong>
+                                                                    <span>Supported backup application</span>
+                                                                </div>
+                                                            </a>
+                                                        </div>
+
+                                                        <div class="mega-menu-item-two mega-menu-item-three">
+                                                            <a href="netbackup.html">
+                                                                <div class="icon">
+                                                                    <img src="assets/images/mega-menu/24.svg"
+                                                                        alt="Veritas">
+                                                                </div>
+                                                                <div class="content">
+                                                                    <strong class="title">Veritas</strong>
+                                                                    <span>Supported backup application</span>
+                                                                </div>
+                                                            </a>
+                                                        </div>
+
+                                                        <div class="mega-menu-item-two mega-menu-item-three">
+                                                            <a href="vssbackup.html">
+                                                                <div class="icon">
+                                                                    <img src="assets/images/mega-menu/17.svg"
+                                                                        alt="VSS Backup">
+                                                                </div>
+                                                                <div class="content">
+                                                                    <strong class="title">VSS backup</strong>
+                                                                    <span>Supported backup application</span>
+                                                                </div>
+                                                            </a>
+                                                        </div>
+
+                                                        <div class="mega-menu-item-two mega-menu-item-three">
+                                                            <a href="oraclerecovery.html">
+                                                                <div class="icon">
+                                                                    <img src="assets/images/mega-menu/25.svg"
+                                                                        alt="Oracle Recovery">
+                                                                </div>
+                                                                <div class="content">
+                                                                    <strong class="title">Oracle Recovery</strong>
+                                                                    <span>Supported backup application</span>
+                                                                </div>
+                                                            </a>
+                                                        </div>
+
+                                                    </div>
+                                                </div>
+
+                                                <div class="tg-mega-menu-right-side-two">
+                                                    <h5 class="mega-menu-title mega-menu-title-two">BACKUP SOLUTIONS
+                                                        OFFER</h5>
+                                                    <div class="reliable__box">
+                                                        <h2 class="title">Reliable Managed Data Backup</h2>
+                                                        <p>Reliable, fast, and always supportive. Ensure your business
+                                                            data is safe with our excellent recovery solutions.</p>
+                                                        <a href="pricing-two.html" class="tg-btn tg-border-btn-four">See
+                                                            Pricing
+                                                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                                                xmlns="http://www.w3.org/2000/svg">
+                                                                <path d="M9.16797 7.5L11.668 10L9.16797 12.5"
+                                                                    stroke="currentColor" stroke-width="1.5"
+                                                                    stroke-linecap="round" stroke-linejoin="round" />
+                                                                <path
+                                                                    d="M2.5 10C2.5 10.9849 2.69399 11.9602 3.0709 12.8701C3.44781 13.7801 4.00026 14.6069 4.6967 15.3033C5.39314 15.9997 6.21993 16.5522 7.12987 16.9291C8.03982 17.306 9.01509 17.5 10 17.5C10.9849 17.5 11.9602 17.306 12.8701 16.9291C13.7801 16.5522 14.6069 15.9997 15.3033 15.3033C15.9997 14.6069 16.5522 13.7801 16.9291 12.8701C17.306 11.9602 17.5 10.9849 17.5 10C17.5 8.01088 16.7098 6.10322 15.3033 4.6967C13.8968 3.29018 11.9891 2.5 10 2.5C8.01088 2.5 6.10322 3.29018 4.6967C3.29018 6.10322 2.5 8.01088 2.5 10Z"
+                                                                    stroke="currentColor" stroke-width="1.5"
+                                                                    stroke-linecap="round" stroke-linejoin="round" />
+                                                            </svg>
+                                                        </a>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </li>
+
+                                        <li><a href="unifiedbackup.html">Unified Backup</a></li>
+                                        <li><a href="pricing-two.html">Products</a></li>
+                                        <li><a href="contact.html">Customer Presence</a></li>
+                                        <li class="menu-item-has-children">
+                                            <a href="#">Help Center</a>
+                                            <ul class="sub-menu">
+                                                <li><a href="about.html">About</a></li>
+                                                <li><a href="support.html">Support</a></li>
+                                                <li><a href="contact.html">Contact</a></li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="mobile-nav-toggler"><i class="tg-flaticon-menu-1"></i></div>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tgmobile__menu">
+            <nav class="tgmobile__menu-box">
+                <div class="close-btn"><i class="tg-flaticon-close-1"></i></div>
+                <div class="nav-logo">
+                    <a href="index.html"><img src="assets/images/logo/logo-4.png" alt="Logo"></a>
+                </div>
+                <div class="tgmobile__menu-outer">
+                </div>
+                <div class="social-links">
+                    <ul class="list-wrap">
+                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+        <div class="tgmobile__menu-backdrop"></div>
+    </header>
+    <main class="main-area fix">
+
+        <section class="banner__area-three fix">
+            <div class="container">
+                <div class="row align-items-center justify-content-center">
+                    <div class="col-lg-6 col-md-10 order-0 order-lg-2">
+                        <div class="banner__img-wrap-three">
+                            <img src="assets/images/banner/h3_hero_img.svg" alt="img">
+                            <div class="shape">
+                                <img src="assets/images/banner/h3_hero_shape01.svg" alt="shape" data-aos="fade-down"
+                                    data-aos-delay="200">
+                                <img src="assets/images/banner/h3_hero_shape02.svg" alt="shape" data-aos="fade-left"
+                                    data-aos-delay="200">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="banner__content-three">
+                            <span class="sub-title">
+                                Supported Platforms
+                            </span>
+                            <h2 class="title">Private Cloud <span>Disaster</span> Recovery</h2>
+                            <p>G-Immute facilitates replication from one G-Immute system at a primary site to another
+                                G-Immute system at a secondary site, serving as a robust disaster recovery solution.</p>
+                            <div class="tg-btn-group">
+                                <a class="tg-btn tg-btn-two" href="contact.html">Get Started</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="banner__shape-wrap">
+                <img src="assets/images/banner/h3_hero_bg_shape.png" alt="shape">
+            </div>
+        </section>
+
+        <section class="features__area-three section-py-120">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="section__title text-center mb-50">
+                            <h2 class="title">Robust Site Replication</h2>
+                            <p>Ensure business continuity with our flexible Private Cloud options.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row gutter-y-24">
+                    <div class="col-md-4">
+                        <div class="features__item-five">
+                            <div class="features__content-five">
+                                <div class="icon mb-4">
+                                    <i class="fas fa-server fa-3x text-success"></i>
+                                </div>
+                                <h3 class="title">Site-to-Site Replication</h3>
+                                <p>Seamlessly replicate data from your primary G-Immute system to a secondary system to
+                                    ensure data availability during disasters.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="features__item-five">
+                            <div class="features__content-five">
+                                <div class="icon mb-4">
+                                    <i class="fas fa-building fa-3x text-success"></i>
+                                </div>
+                                <h3 class="title">Secondary Data Centre</h3>
+                                <p>Utilize your organization's own secondary data centre as a designated disaster
+                                    recovery site for full control.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="features__item-five">
+                            <div class="features__content-five">
+                                <div class="icon mb-4">
+                                    <i class="fas fa-hdd fa-3x text-success"></i>
+                                </div>
+                                <h3 class="title">Leased Rack Space</h3>
+                                <p>Don't have a second site? You can use leased rack space within a third-party hosting
+                                    facility as your recovery target.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="success__area section-py-120 bg-light">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="success__img">
+                            <img src="assets/images/feature/Hybridclouddisasterrecovery.jpg" alt="Private Cloud DR"
+                                style="border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="success__content">
+                            <h2 class="title">Secure Private Replication</h2>
+                            <p>Our Private Cloud solution ensures that your data remains within your control while
+                                providing enterprise-grade disaster recovery.</p>
+                            <ul class="list-wrap success__list">
+                                <li>
+                                    <p><span>Data Sovereignty:</span> Keep your data within your defined infrastructure.
+                                    </p>
+                                </li>
+                                <li>
+                                    <p><span>High Speed:</span> Optimized replication protocols for fast data transfer.
+                                    </p>
+                                </li>
+                                <li>
+                                    <p><span>Cross-Site Dedupe:</span> Efficient bandwidth usage between sites.</p>
+                                </li>
+                            </ul>
+                            <a href="contact.html" class="tg-btn tg-btn-two mt-30">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="support__area support__area-two section-py-120">
+            <div class="container">
+                <div class="support__inner-wrap-two has-animation">
+                    <div class="row align-items-center justify-content-center text-center">
+                        <div class="col-lg-10">
+                            <div class="support__content support__content-two">
+                                <div class="section__title mb-40">
+                                    <h2 class="title">Setup your Private Cloud today</h2>
+                                    <p style="color: white; margin-top: 15px;">We can help you architect a replication
+                                        strategy that fits your specific infrastructure.</p>
+                                </div>
+                                <a href="contact.html" class="tg-btn tg-btn-two">Contact Us</a>
+                            </div>
+                        </div>
+                    </div>
+                    <svg class="shape" width="158" height="24" viewBox="0 0 158 24" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M69.7142 0.0317909C69.4741 0.0498856 68.6882 0.107126 67.9677 0.158902C53.4981 1.19988 34.1707 5.85317 21.0452 11.4561C9.81998 16.2478 -0.151768 22.0278 0.00174959 23.6538C0.036767 24.0241 0.388425 24.03 1.50042 23.679C2.49951 23.3636 2.43332 23.3196 1.31241 23.5539C0.196222 23.7872 0.154568 23.7417 0.85841 23.0576C3.79498 20.2033 18.3601 13.2228 28.3442 9.8847C44.6053 4.44797 60.6901 1.44434 73.7749 1.40098C78.7808 1.38441 80.0623 1.60549 80.0623 2.48568C80.0623 3.6793 75.0054 7.01195 71.7227 7.98181C61.7857 10.9175 48.8795 15.9927 47.4536 17.5254C46.9788 18.0358 47.2131 18.7167 47.8636 18.7167C49.1436 18.7167 59.1241 14.9004 67.2255 11.3132C70.0471 10.0639 70.4362 9.94553 78.5777 7.86168C90.9303 4.70004 97.3086 3.65879 105.299 3.49943C108.587 3.43395 108.916 3.50606 108.442 4.18855C107.487 5.56411 100.384 9.0906 88.1399 14.2674C85.9769 15.1819 85.4413 15.8101 86.1793 16.5671L86.4457 16.8403L87.38 16.7934C88.0872 16.7579 88.8848 16.6139 90.6589 16.2015C96.6864 14.8001 108.106 12.4839 113.639 11.5406C123.048 9.93639 133.353 8.81649 147.914 7.81564C150.085 7.66649 151.792 7.49818 152.979 7.31651C153.963 7.16584 155.496 6.97191 156.384 6.88565L158 6.7287L156.908 6.6634C156.308 6.62748 155.031 6.48917 154.07 6.35606C149.741 5.75616 142.692 6.14072 127.262 7.8186C117.316 8.90007 105.433 10.9882 94.6183 13.5546C93.9069 13.7235 93.2585 13.8603 93.1775 13.8586C93.0964 13.8569 93.9732 13.4408 95.1259 12.9338C108.252 7.16037 111.235 5.14542 109.991 2.89146C109.489 1.98368 108.637 1.7721 105.474 1.77058C97.8514 1.76682 89.901 3.033 79.0626 5.97688C77.4871 6.40479 77.4915 6.40694 78.5001 5.69838C82.2859 3.03846 82.1052 0.939927 78.0256 0.187026C77.3427 0.0610802 70.9178 -0.0590409 69.7142 0.0317909Z"
+                            fill="white" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <div class="deal__area">
+            <div class="container">
+                <div class="rts-brand rts-brand__bg--section pt-100 pb-120">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <div class="rts-brand__wrapper mb-5 text-center">
+                                    <div class="rts-brand__wrapper--text">
+                                        <h3 data-sal="slide-down">Trusted by Industry Leaders</h3>
+                                        <div class="rts-brand__wrapper--text-review d-flex justify-content-center gap-3 align-items-center"
+                                            data-sal="slide-down">
+                                            <div class="review">
+                                                <div class="star d-flex align-items-center gap-2">
+                                                    Excellent <img alt="star"
+                                                        src="assets/images/brand/review-star.svg" />
+                                                </div>
+                                            </div>
+                                            <div class="review__company">150+ reviews</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="brand-slider-wrapper">
+                                    <div class="swiper rts-brand__slider brand-marquee">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <div class="rts-brand__slider--single"><img
+                                                        src="assets/images/brand/1.png" alt="Brand"></div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="rts-brand__slider--single"><img
+                                                        src="assets/images/brand/2.png" alt="Brand"></div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="rts-brand__slider--single"><img
+                                                        src="assets/images/brand/3.png" alt="Brand"></div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="rts-brand__slider--single"><img
+                                                        src="assets/images/brand/4.png" alt="Brand"></div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="rts-brand__slider--single"><img
+                                                        src="assets/images/brand/5.png" alt="Brand"></div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="rts-brand__slider--single"><img
+                                                        src="assets/images/brand/6.png" alt="Brand"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="footer__area has-animation footer__area-two">
+        <div class="footer__top footer__top-two">
+            <div class="pt-5 container">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer__widget">
+                            <div class="footer__logo mb-15">
+                                <a href="index.html"><img src="assets/images/logo/logo-4.png" alt="logo"
+                                        style="max-height: 50px;"></a>
+                            </div>
+                            <div class="footer__content footer__content-two">
+                                <p>G-Immute Tiered Backup Storage: Pioneering the Future Discover the reasons behind
+                                    G-Immute’s position as the front runner in backup storage.</p>
+                            </div>
+                            <div class="footer__social footer__social-two">
+                                <span class="title">Get Connected</span>
+                                <ul class="list-wrap">
+                                    <li><a href="#" target="_blank"><i class="fab fa-facebook"></i></a></li>
+                                    <li><a href="#" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+                                    <li><a href="#" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer__widget footer__widget-two">
+                            <h4 class="footer__widget-title">Company</h4>
+                            <div class="footer__link">
+                                <ul class="list-wrap">
+                                    <li><a href="index.html">Home</a></li>
+                                    <li><a href="pricing-two.html">Products</a></li>
+                                    <li><a href="supportedplatforms.html">Supported Platforms</a></li>
+                                    <li><a href="about.html">About Us</a></li>
+                                    <li><a href="contact.html">Contact</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer__widget footer__widget-two">
+                            <h4 class="footer__widget-title">Contact</h4>
+                            <div class="footer__link">
+                                <ul class="list-wrap">
+                                    <li><a href="tel:8442202204">(844) 220-2204</a></li>
+                                    <li><a href="mailto:support@greencloud.live">support@greencloud.live</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer__widget footer__widget-two">
+                            <h4 class="footer__widget-title">Location</h4>
+                            <p style=" font-size: 15px;">Green Cloud Services CO LLC<br>2719 Hollywood Blvd.<br>Dajeej -
+                                Hollywood, FL 33020, USA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom footer__bottom-two">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="copy-right-text text-center">
+                            <p>@ 2025 <span>Green Cloud</span> All Right Reserved.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/vendor/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/jquery.odometer.min.js"></script>
+    <script src="assets/js/jquery.appear.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/nice-select.js"></script>
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <script src="assets/js/jquery.parallaxScroll.min.js"></script>
+    <script src="assets/js/jarallax.min.js"></script>
+    <script src="assets/js/jquery.marquee.min.js"></script>
+    <script src="assets/js/ajax-form.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var brandSwiper = new Swiper('.brand-marquee', {
+                spaceBetween: 50,
+                centeredSlides: true,
+                speed: 5000,
+                autoplay: {
+                    delay: 0,
+                    disableOnInteraction: false,
+                },
+                loop: true,
+                slidesPerView: 'auto',
+                allowTouchMove: false,
+                breakpoints: {
+                    0: { slidesPerView: 2 },
+                    576: { slidesPerView: 3 },
+                    768: { slidesPerView: 4 },
+                    992: { slidesPerView: 5 },
+                    1200: { slidesPerView: 6 }
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
